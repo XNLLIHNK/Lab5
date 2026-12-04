@@ -1,3 +1,23 @@
 spring:
   application:
-    name: 1БИБ23227
+    name: 1БИб23227
+  datasource:
+    url: ${DB_URL}
+    username: ${DB_USERNAME}
+    password: ${DB_PASSWORD}
+    driver-class-name: org.postgresql.Driver
+  jpa:
+    hibernate:
+      ddl-auto: none
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.PostgreSQLDialect
+    show-sql: true
+  sql:
+    init:
+      mode: never
+
+jwt:
+  secret: "SuperSecretKeyForLab5JwtTokenGenerationThatMustBeLongEnough256Bits"
+  access-expiration: 900000
+  refresh-expiration: 604800000
